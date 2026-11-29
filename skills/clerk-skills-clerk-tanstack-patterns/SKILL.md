@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: clerk-skills-clerk-tanstack-patterns
-description: "Auth with Clerk in TanStack Start — clerkMiddleware, beforeLoad guards, createServerFn, Vinxi..."
+description: "Auth with Clerk in TanStack Start, clerkMiddleware, beforeLoad guards, createServerFn, Vite server..."
 ---
 
 # Clerk TanStack Start auth patterns
 
-Curated by Skill Harbor — a short pointer to @clerk's official guide for `@clerk/tanstack-react-start`: wiring `clerkMiddleware()` into the Vinxi server entry, wrapping `<ClerkProvider>` in the root route, the two auth layers (server layer with `createServerFn` + `auth()`, router layer with `beforeLoad` guards that `throw redirect`), and a common-pitfalls table. Honest caveats: no license declared in the repository — license unknown, so this is a short fiche linking to the source, without reusing its content; needs a Clerk publishable + secret key (free tier); both auth layers are server-executed — client hooks only cover the browser side. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
+Curated by Skill Harbor, a short pointer to @clerk's official guide for `@clerk/tanstack-react-start`: wiring `clerkMiddleware()` into the Vite server setup, with CSRF protection (`createCsrfMiddleware`) before it, wrapping `<ClerkProvider>` in the root route, the two auth layers (server layer with `createServerFn` + `auth()`, router layer with `beforeLoad` guards that `throw redirect`), and a common-pitfalls table. Updated November 29, 2026: switched from Vinxi to Vite, with CSRF middleware before clerkMiddleware and `VITE_CLERK_PUBLISHABLE_KEY`. Honest caveats: the skill's frontmatter declares MIT, but the repository carries no LICENSE file, so this is a short fiche linking to the source, without reusing its content; needs a Clerk publishable + secret key (free tier); both auth layers are server-executed, client hooks only cover the browser side. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
 
 - Listing: https://theskillharbor.com/products/clerk-skills-clerk-tanstack-patterns
 - Fiche en français: https://theskillharbor.com/fr/products/clerk-skills-clerk-tanstack-patterns

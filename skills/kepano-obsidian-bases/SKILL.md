@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: kepano-obsidian-bases
-description: "Formula syntax reference for Obsidian Bases — functions, properties, dates, file metadata..."
+description: "Create and edit Obsidian Bases (.base files): views, filters, formulas, kanban, and sorting"
 ---
 
 # Obsidian Bases
 
-Honest caveats: formulas only — it deliberately excludes YAML editing, Dataview, and Bases internals beyond the formula language; requires an Obsidian vault with the Bases feature. Skill Harbor never reviews the code, review it yourself before use.
+Curated by Skill Harbor, a reference skill for Obsidian Bases (the new database/core plugin) by @kepano, listed here with credit to its creator. Create and edit .base files: views (table, cards, list, map, kanban), filters, formulas, summaries. Formula syntax with field types (checkbox, date, datetime, formula, list, number, text), operators, built-in functions (string, math, date, array), property references like `note.title`, file metadata like `file.ctime`/`file.folder`, sorting, aggregation, with gotchas (array functions not on lists, `contains()` for tag/array membership). Updated November 29, 2026: re-pinned to commit 96cf4d1; new kanban view (Obsidian 1.14+), multi-property sorting, inline `base` embeds, and a `note.` rule: in `properties:`, note properties must use `note.` or the setting is ignored. Honest caveats: Bases itself, not Dataview; kanban drag-and-drop only moves Markdown notes; requires a vault with Bases on. Skill Harbor never reviews the code, review it yourself before use.
 
 - Listing: https://theskillharbor.com/products/kepano-obsidian-bases
 - Fiche en français: https://theskillharbor.com/fr/products/kepano-obsidian-bases

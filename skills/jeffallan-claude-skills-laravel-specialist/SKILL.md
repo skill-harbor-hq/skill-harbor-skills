@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: jeffallan-claude-skills-laravel-specialist
-description: "Modern Laravel 12 patterns — Form Requests, ViewModels, actions, no god controllers"
+description: "Modern Laravel 12 patterns: Form Requests, ViewModels, actions, no god controllers"
 ---
 
 # Laravel Specialist
 
-Skill Harbor never reviews the code, review it yourself before use.
+Curated by Skill Harbor, a Laravel specialist skill built on strict architectural rules: fat models with thin controllers, zero static methods, typed everything, no `env()` outside config, no `DB::raw` without reason, no direct model creation in controllers, always `$request->validated()`. Covers the modern Laravel 12 stack: Form Requests with inline `Gate::authorize`, ViewModels for Blade presentation, invokable Action classes over service classes, custom attribute casts, API resources, policies, observers, and queues, then the deeper toolkit: collections, pipeline pattern, conditional query builders, upserts, Eloquent performance (chunking, cursors, index hints, `withoutLazyLoading` prevention), model pruning, and API rate limiting. Updated November 29, 2026: the upstream skill moved to Laravel 12+ idioms: a defined Backed Enum, the casts() method instead of the $casts property, the #[Scope] attribute (needs Laravel 12.4+) instead of scopePublished, and a single Queueable trait instead of four. Includes a refactoring guide (code smells → fixes) and an explicit anti-patterns list. Honest notes: the install prompt above says to install this as an agent skill folder; the SKILL.md is a patterns document, not an executable, everything applies to your own Laravel project, nothing runs on its own. By @jeffallan, listed here with credit to its creator. Skill Harbor never reviews the code, review it yourself before use.
 
 - Listing: https://theskillharbor.com/products/jeffallan-claude-skills-laravel-specialist
 - Fiche en français: https://theskillharbor.com/fr/products/jeffallan-claude-skills-laravel-specialist
