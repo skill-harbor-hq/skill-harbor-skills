@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: inference-sh-skills-llm-models
-description: "💳 Paid API — short listing (license not verifiable): call Claude, Gemini, Kimi, GLM and 100+ LLMs..."
+description: "💳 Paid API — short listing (license not verifiable): call Claude 5.5, Gemini 4 Argon, Kimi K3 and..."
 ---
 
 # LLM Models — access 100+ language models via inference.sh (short listing)
 
-Selected by Skill Harbor — short listing (the discovery manifest carries no verifiable license for this skill — the manifest makes faith, so no content is reproduced): 💳 Paid API required — model calls through inference.sh consume billed usage; you need an inference.sh account with billing. @inference-sh's llm-models skill teaches the agent to access 100+ language models through the belt CLI over OpenRouter: Claude Opus/Sonnet/Haiku 4.5, Gemini 3 Pro, Kimi K2, GLM-4.6 and more — one API for every model with automatic fallback and cost optimization. It ships a model reference table, example commands for coding/writing/analysis/agents, system-prompt workflows, and links to sibling skills (full platform CLI, web search for RAG, image/video generation). Honest caveats: license terms not verifiable — short listing with a link only, nothing copied; usage is billed per model — check inference.sh pricing; model availability changes over time, so verify the model table is current before use; follow the source link and read the terms yourself before use. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
+Selected by Skill Harbor — short listing (the discovery manifest carries no verifiable license for this skill — the manifest makes faith, so no content is reproduced): 💳 Paid API required — model calls through inference.sh consume billed usage; you need an inference.sh account with billing. @inference-sh's llm-models skill teaches the agent to access 7 first-party language models through the belt CLI, no OpenRouter: Claude Fable 5.1, Claude Opus/Sonnet/Haiku 5.5, Gemini 4 Argon, Kimi K3 and GLM-5.3 — one shared text input format for every model, with direct app IDs (anthropic/, google/, melious/). It ships a model reference table, example commands for coding/writing/analysis/agents, system-prompt workflows, and links to sibling skills (full platform CLI, web search for RAG, image/video generation). Honest caveats: license terms not verifiable — short listing with a link only, nothing copied; usage is billed per model — check inference.sh pricing; model availability changes over time, so verify the model table is current before use; follow the source link and read the terms yourself before use. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
 
 - Listing: https://theskillharbor.com/products/inference-sh-skills-llm-models
 - Fiche en français: https://theskillharbor.com/fr/products/inference-sh-skills-llm-models

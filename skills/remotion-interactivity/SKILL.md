@@ -1,7 +1,7 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: remotion-interactivity
-description: "Guidance for structuring Remotion markup so the video stays editable in Remotion Studio: build..."
+description: "Guidance for structuring Remotion markup so the video stays editable in Remotion Studio: editable..."
 ---
 
 # Remotion Interactivity

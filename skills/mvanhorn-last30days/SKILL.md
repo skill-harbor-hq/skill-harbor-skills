@@ -6,7 +6,7 @@ description: "Research what people actually say about any topic in the last 30 d
 
 # Last 30 Days Research
 
-Honest caveats: it is a large skill (~2 400 lines with helper scripts) that needs node and python3; the best source coverage requires optional API keys (ScrapeCreators, OpenAI, X, Perplexity, Brave, Apify and others) — without them some sources stay silent, so check the doctor output. Skill Harbor never reviews the code, review it yourself before use.
+Honest caveats: it is a large skill (~2 400 lines with helper scripts) that needs node and python3; the best source coverage requires optional API keys (ScrapeCreators, OpenAI, X, Perplexity, Brave, Apify and others) — without them some sources stay silent, so check the doctor output. Person runs use Deepline only with a Deepline key, and a Reddit session cookie is read only with its own consent. Skill Harbor never reviews the code, review it yourself before use.
 
 - Listing: https://theskillharbor.com/products/mvanhorn-last30days
 - Fiche en français: https://theskillharbor.com/fr/products/mvanhorn-last30days

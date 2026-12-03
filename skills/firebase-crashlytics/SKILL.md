@@ -6,7 +6,7 @@ description: "Comprehensive guide for Firebase Crashlytics — provisioning, SDK
 
 # Firebase Crashlytics
 
-Honest caveats: requires both a Firebase project and a Firebase app (Android or iOS); provisioning and reading data are CLI/MCP-driven — the skill guides, it doesn't click the console for you. Skill Harbor never reviews the code, review it yourself before use.
+Updated December 3, 2026: re-pinned to cover Web. Honest caveats: requires both a Firebase project and a Firebase app (Android, iOS or Web); provisioning and reading data are CLI/MCP-driven — the skill guides, it doesn't click the console for you; Web provisioning needs CLI v15.35.0+ and Blaze billing. Skill Harbor never reviews the code, review it yourself before use.
 
 - Listing: https://theskillharbor.com/products/firebase-crashlytics
 - Fiche en français: https://theskillharbor.com/fr/products/firebase-crashlytics

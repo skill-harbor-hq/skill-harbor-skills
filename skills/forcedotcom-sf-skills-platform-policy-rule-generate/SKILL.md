@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: forcedotcom-sf-skills-platform-policy-rule-generate
-description: "Author PolicyRuleDefinition and PolicyRuleDefinitionSet metadata for Salesforce Data Cloud..."
+description: "Create Data Cloud governance policies via the Data 360 and headless-360 MCP sessions — OLS, FLS..."
 ---
 
 # Data Cloud policy rule authoring
 
-Honest caveats: gated on the `EnforceOMatic` and `PolicyRuleMDAPI` org permissions, min API v64.0 (66.0 for `PolicyJsonExpression` conditions); some shapes are not authorable via MDAPI at all (identified-guest record access, `SCALAR`/`PLURAL_ATTRIBUTE` paths need a runtime RuleProvider); the agent's user-facing text must never name internal engines or implementation internals (the skill's output-hygiene rules). Apache-2.0 licensed. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
+Honest caveats: needs a Data 360 MCP session and a headless-360 MCP session plus the EnforceOMatic and PolicyRuleMDAPI org permissions, min API v66.0; Data Cloud policies only (no Security Center, DSAR, User Access or core administrative policies); dataspace-scoped OLS is parked and unsupported; the agent's user-facing text must never name internal engines or implementation internals (the skill's output-hygiene rules). Apache-2.0 licensed. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
 
 - Listing: https://theskillharbor.com/products/forcedotcom-sf-skills-platform-policy-rule-generate
 - Fiche en français: https://theskillharbor.com/fr/products/forcedotcom-sf-skills-platform-policy-rule-generate

@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: bmad-code-org-bmad-method-bmad-agent-pm
-description: "BMad's PM persona: drives PRD creation through user interviews, requirements discovery, stakeholder..."
+description: "BMad's PM persona: rewritten workflow, PRD creation via interviews, ticket tree, bmad-facilitate —..."
 ---
 
 # John — BMad product manager persona (short pointer)
 
-Curated by Skill Harbor, a short pointer to @bmad-code-org's John, the product manager persona of the BMad method: drives PRD creation through user interviews, requirements discovery and stakeholder alignment, translating product vision into small validated increments development can ship. Same activation skeleton as the other BMad personas, customization stack resolution, persona adoption, persistent facts, project document discovery, menu dispatch. Honest caveats: updated November 30, 2026, corrected the license: MIT, Copyright (c) 2025 BMad Code, LLC. Reuse it with attribution and respect the BMad trademark notice; this stays a short fiche linking to the source by editorial choice; it only makes sense inside a BMad project (requires the `bmad` skill and a `_bmad/` project folder), which this fiche does not provide. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
+Curated by Skill Harbor, a short pointer to @bmad-code-org's John, the product manager persona of the BMad method: SKILL.md is now a rewritten workflow that still drives PRD creation through user interviews, requirements discovery and stakeholder alignment, translating product vision into small validated increments development can ship, now over a fractal ticket tree (program, initiative, epic) and through the bmad-facilitate engine (create, update and validate intents), with knowledge.py lookups and template listing via list_templates.py. Same activation skeleton as the other BMad personas: customization stack, persona adoption, persistent facts, document discovery, menu dispatch. Honest caveats: updated December 3, 2026, re-pinned to the rewritten upstream version; license: MIT, Copyright (c) 2025 BMad Code, LLC. Reuse it with attribution and respect the BMad trademark notice; this stays a short fiche linking to the source by editorial choice; it only makes sense inside a BMad project (requires the bmad skill and a _bmad/ project folder), which this fiche does not provide. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
 
 - Listing: https://theskillharbor.com/products/bmad-code-org-bmad-method-bmad-agent-pm
 - Fiche en français: https://theskillharbor.com/fr/products/bmad-code-org-bmad-method-bmad-agent-pm

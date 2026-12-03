@@ -6,7 +6,7 @@ description: "Curated by Skill Harbor: Rewrites AI-generated Japanese into natur
 
 # Yomiyasu
 
-Curated by Skill Harbor: Rewrites AI-generated Japanese into natural, high-information-density prose while preserving meaning: it dismantles inanimate subjects, concretizes metaphorical verbs, strips emoji and decorative colons, and rebuilds sentences so who did what is clear, with a bundled linter and diff checker. By @nanaism, listed here with credit to its creator. Discovered via GitHub. Japanese-language skill; disable similar style skills while using it to avoid conflicting instructions. Skill Harbor never reviews the code, review it yourself before use.
+Curated by Skill Harbor: Rewrites AI-generated Japanese into natural, high-information-density prose while preserving meaning: it dismantles inanimate subjects, concretizes metaphorical verbs, strips emoji and decorative colons, and rebuilds sentences so who did what is clear, with a bundled linter and diff checker. Version 3.0.0 condenses the rules to a third and reworks the steps one place at a time, with calque checks, allow/flag word lists, and 13 document kinds. By @nanaism, listed here with credit to its creator. Discovered via GitHub. Japanese-language skill; disable similar style skills while using it to avoid conflicting instructions. Skill Harbor never reviews the code, review it yourself before use.
 
 - Listing: https://theskillharbor.com/products/nanaism-yomiyasu-yomiyasu
 - Fiche en français: https://theskillharbor.com/fr/products/nanaism-yomiyasu-yomiyasu

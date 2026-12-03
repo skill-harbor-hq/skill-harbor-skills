@@ -1,7 +1,7 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: addyosmani-spec-driven-development
-description: "Write the spec before the code — a gated SPECIFY → PLAN → TASKS → IMPLEMENT workflow"
+description: "Write the spec before the code — a gated SPECIFY → PLAN → TASKS → IMPLEMENT workflow, with Spec..."
 ---
 
 # Spec-Driven Development

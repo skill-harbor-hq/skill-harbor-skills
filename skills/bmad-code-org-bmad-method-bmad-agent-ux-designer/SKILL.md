@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: bmad-code-org-bmad-method-bmad-agent-ux-designer
-description: "BMad's UX persona: turns user needs into interaction design and UX specs balancing empathy with..."
+description: "BMad's UX persona: rewritten workflow, trigger-map, brand identity, website design, ux-audit —..."
 ---
 
 # Sally — BMad UX designer persona (short pointer)
 
-Curated by Skill Harbor, a short pointer to @bmad-code-org's Sally, the UX designer persona of the BMad method: translates user needs into interaction design and UX specifications that make users feel understood, balancing empathy with edge-case rigor, feeding both architecture and implementation with clear, opinionated design intent. Same activation skeleton as the other BMad personas, customization stack resolution, persona adoption, persistent facts, project document discovery, menu dispatch. Honest caveats: updated November 30, 2026, corrected the license: MIT, Copyright (c) 2025 BMad Code, LLC. Reuse it with attribution and respect the BMad trademark notice; this stays a short fiche linking to the source by editorial choice; it only makes sense inside a BMad project (requires the `bmad` skill and a `_bmad/` project folder), which this fiche does not provide. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
+Curated by Skill Harbor, a short pointer to @bmad-code-org's Sally, the UX designer persona of the BMad method: SKILL.md is now a rewritten workflow that still translates user needs into interaction design and UX specifications that make users feel understood, balancing empathy with edge-case rigor, feeding both architecture and implementation with clear design intent, now with UX-first strategy (trigger-map, brand-identity, design-direction), website-design, ux-audit, and bridges to Stitch, Claude Design and Figma, plus knowledge.py lookups and document work through the bmad-facilitate engine. Same activation skeleton as the other BMad personas: customization stack, persona adoption, persistent facts, document discovery, menu dispatch. Honest caveats: updated December 3, 2026, re-pinned to the rewritten upstream version; license: MIT, Copyright (c) 2025 BMad Code, LLC. Reuse it with attribution and respect the BMad trademark notice; this stays a short fiche linking to the source by editorial choice; it only makes sense inside a BMad project (requires the bmad skill and a _bmad/ project folder), which this fiche does not provide. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
 
 - Listing: https://theskillharbor.com/products/bmad-code-org-bmad-method-bmad-agent-ux-designer
 - Fiche en français: https://theskillharbor.com/fr/products/bmad-code-org-bmad-method-bmad-agent-ux-designer

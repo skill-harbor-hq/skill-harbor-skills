@@ -1,7 +1,7 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: software-mansion-argent-metro-debugger
-description: "Debug the JS runtime via CDP — React Native through Metro, Chromium through the same surface"
+description: "Debug the JS runtime via CDP — React Native through Metro, Chromium through the same surface, now..."
 ---
 
 # Argent Metro Debugger

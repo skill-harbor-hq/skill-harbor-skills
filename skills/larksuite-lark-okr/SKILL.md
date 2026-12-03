@@ -1,7 +1,7 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: larksuite-lark-okr
-description: "Manage Feishu/Lark OKRs from the terminal — cycles, objectives, key results, indicators, alignments..."
+description: "Manage Feishu/Lark OKRs from the terminal — cycles, objectives, key results, indicators..."
 ---
 
 # Lark OKR

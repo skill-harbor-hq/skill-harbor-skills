@@ -1,7 +1,7 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: github-git-commit
-description: "Create semantic git commits — conventional message analysis, intelligent staging, message generation"
+description: "Create semantic git commits — conventional message analysis, intelligent staging, safe conflict..."
 ---
 
 # Git Commit (Conventional Commits)

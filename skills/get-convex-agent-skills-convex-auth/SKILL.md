@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: get-convex-agent-skills-convex-auth
-description: "Install and wire @convex-dev/auth sign-in (passkeys/OAuth) with the auth.config.ts that the wizard..."
+description: "Install and wire @convex-dev/auth sign-in (username + passkey by default) with the auth.config.ts..."
 ---
 
 # Convex Auth
 
-Honest caveats: requires a Convex project and deployment (free tier exists); ConvexAuthProvider and route guards go in the client. Skill Harbor never reviews the code, review it yourself before use.
+Honest caveats: requires a Convex project and deployment (free tier exists); passkeys need a real or virtual authenticator, so the in-browser sign-in check is yours to run; ConvexAuthProvider and route guards go in the client. Skill Harbor never reviews the code, review it yourself before use.
 
 - Listing: https://theskillharbor.com/products/get-convex-agent-skills-convex-auth
 - Fiche en français: https://theskillharbor.com/fr/products/get-convex-agent-skills-convex-auth

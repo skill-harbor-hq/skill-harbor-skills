@@ -1,7 +1,7 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: zenstory-ai-oh-story-claudecode-story-review
-description: "Review novel chapters across structure, characters, prose and setting with a 4-agent pipeline and..."
+description: "Review novel chapters across structure, characters, prose and setting with a 4-agent pipeline..."
 ---
 
 # Adversarial multi-view fiction review (full/lean/solo)

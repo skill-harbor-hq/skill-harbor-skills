@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: cursor-plugins-why
-description: "Answer \"why does this code exist\" with parallel investigator agents over git, tickets, docs, chat..."
+description: "Answer \"why does this code exist\" from the record: commits and PR discussions, cited, inferences..."
 ---
 
 # Why — multi-source design-rationale investigations (short pointer)
 
-Curated by Skill Harbor — a short pointer to @cursor's why skill: a rigorous methodology for answering "why does this code work this way" instead of "what does it do". The workflow anchors the investigation in concrete code (blame, log, PR numbers), then spawns parallel investigator agents — one per evidence category: source control, issue tracker, long-form docs, team chat, infrastructure observability, error tracking, product analytics warehouse — over the MCPs available in the environment, and synthesizes the findings under a strict epistemics framework (what we know, what we infer, competing hypotheses, what we don't know, one line per source consulted). Honest caveats: licensed under MIT (Copyright (c) 2026 Lauren Tan); this is a short fiche linking to the source, without reusing its content; it is built for Cursor's environment (MCP discovery, Task subagents, `pstack-models.mdc` model slugs) — adapt the orchestration to your own agent harness; expect heavy compute on wide sweeps. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
+Curated by Skill Harbor — a short pointer to @cursor's why skill: a 9-line pointer for answering "why does this code work this way" from the record instead of the code — read the commits and PR discussions that introduced the target and each later change, cite what the authors wrote, mark your own inferences as inferences, and say what the record does not answer. Honest caveats: licensed under MIT (Copyright (c) 2026 Lauren Tan); this is a short fiche linking to the source, without reusing its content — it is built for Cursor's environment — adapt it to your own agent harness; the upstream file used to be a full multi-source workflow with parallel per-category investigators over MCPs, removed on November 15, 2026 and replaced by this 9-line pointer. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
 
 - Listing: https://theskillharbor.com/products/cursor-plugins-why
 - Fiche en français: https://theskillharbor.com/fr/products/cursor-plugins-why

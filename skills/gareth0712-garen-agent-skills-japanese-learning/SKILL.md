@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: gareth0712-garen-agent-skills-japanese-learning
-description: "Japanese correction and drill practice tuned for N4–N5 learners"
+description: "Japanese reading, correction and drills for N3–N2 learners"
 ---
 
 # Japanese Corrections for N4–N5
 
-Curated by Skill Harbor — a Japanese skill tuned for JLPT N4–N5 learners: correction of your sentences, grammar drills, and practice matched to the beginner-to-lower-intermediate syllabus. Discovered via skills.sh, listed here with credit to its creator by @gareth0712. Honest caveats: built for N4–N5 — above that level the material may feel too easy. Skill Harbor never reviews the code, review it yourself before use. Not verified.
+Curated by Skill Harbor — a Japanese skill for a learner advancing from N3 to N2, sitting JLPT N2 in December 2026: six-step readings of N2 sentences, correction of your Japanese, vocabulary and grammar as memorizable whole sentences, and N3 drills. Discovered via skills.sh, listed here with credit to its creator by @gareth0712. Honest caveats: built for one learner — answers assume Traditional Chinese and Tokyo daily life, and quoted sentences are explained, never corrected. Skill Harbor never reviews the code, review it yourself before use. Not verified.
 
 - Listing: https://theskillharbor.com/products/gareth0712-garen-agent-skills-japanese-learning
 - Fiche en français: https://theskillharbor.com/fr/products/gareth0712-garen-agent-skills-japanese-learning

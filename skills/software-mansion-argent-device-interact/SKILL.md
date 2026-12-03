@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: software-mansion-argent-device-interact
-description: "Drive iOS simulators, Android emulators, and Chromium apps — tap, gestures, type, screenshots"
+description: "Drive iOS simulators, Android emulators, Chromium and HarmonyOS apps — tap, gestures, type..."
 ---
 
 # Argent Device Interaction
 
-Updated October 20, 2026: upstream extended the fold tool, which folds or unfolds a foldable device by posture or angle, from foldable iOS simulators only to Android emulators as well (a Pixel Fold or generic foldable AVD), with Android-specific notes on the deviceState result, lock-screen handling after folding to closed, and the generic AVD closed-display tap limitation; the rest of the upstream change is punctuation only in SKILL.md and its three reference files, with no other change to tools or behaviour. Skill Harbor never reviews the code, review it yourself before use.
+Updated December 3, 2026: upstream condensed SKILL.md from 26,611 bytes to 3,217, added references/advanced.md, references/harmonyos.md and references/foldables.md, rewrote references/chromium.md, and deleted references/gesture-examples.md and references/secrets.md, whose secret-source table is gone: type secrets only as {{secret:NAME}} placeholders, never plaintext. Skill Harbor never reviews the code, review it yourself before use.
 
 - Listing: https://theskillharbor.com/products/software-mansion-argent-device-interact
 - Fiche en français: https://theskillharbor.com/fr/products/software-mansion-argent-device-interact

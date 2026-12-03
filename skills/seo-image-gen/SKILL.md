@@ -6,7 +6,7 @@ description: "Standalone `skills/` copy of the claude-seo family's banana image-
 
 # SEO Image Gen
 
-MIT licensed. Skill Harbor never reviews the code, review it yourself before use.
+MIT licensed. Skill Harbor never reviews the code, review it yourself before use. In 2.7.1 /seo audit no longer spawns its audit-only agent: delegate to that agent explicitly to assess OG/social images and produce a generation plan.
 
 Part of the Claude SEO family. Installing this listing alone copies only this skill's folder, without the shared launcher, the shared scripts or the sibling skills. For the full family install, its prerequisites and its Muse limits, see the guide: How to Install the Claude SEO Family - /guides/how-to-install-the-claude-seo-family/ - and the other core listings: seo, seo-agentic, seo-audit, seo-backlinks, seo-cluster, seo-competitor-pages, seo-content, seo-content-brief, seo-drift, seo-ecommerce, seo-flow, seo-geo, seo-google, seo-hreflang, seo-image-gen, seo-images, seo-local, seo-maps, seo-page, seo-plan, seo-programmatic, seo-schema, seo-sitemap, seo-sxo, seo-technical.
 

@@ -6,7 +6,7 @@ description: "the single media skill for HyperFrames projects (\"Agent Media OS\
 
 # HyperFrames Media Use
 
-Requires the `hyperframes` CLI and the `heygen` CLI for the free-usage path, plus sign-in for provider features (setup and providers documented in the skill). Skill Harbor never reviews the code, review it yourself before use.
+Sign in free for the HeyGen catalog, asset search and 3 min of Voice Turbo a month on the Free plan; paid calls spend HyperFrames credits, capped by a credit limit you set. Requires the `hyperframes` CLI and the `heygen` CLI for catalog search (setup, sign-in and providers documented in the skill). Skill Harbor never reviews the code, review it yourself before use.
 
 - Listing: https://theskillharbor.com/products/hyperframes-media-use
 - Fiche en français: https://theskillharbor.com/fr/products/hyperframes-media-use

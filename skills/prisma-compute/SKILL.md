@@ -1,7 +1,7 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: prisma-compute
-description: "Prisma Compute deployment guide — Composer 2.0.0, module.ts, prisma deploy/dev, stages, service logs"
+description: "Prisma Compute deployment guide — Composer 2.1.0, module.ts, prisma deploy/dev, existing-app..."
 ---
 
 # Prisma Compute Deployment Guide

@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: momentic-ai-skills-momentic-test
-description: "Write and run Momentic browser E2E tests in YAML — natural-language locators, AI assertions..."
+description: "Write and run Momentic browser, Android and iOS E2E tests in YAML — natural-language locators, AI..."
 ---
 
 # Momentic E2E tests: author, run and maintain browser tests
 
-💳 Paid service — Momentic is a commercial AI end-to-end testing platform; this skill requires a Momentic account plus the Momentic CLI / MCP tools (check their pricing and terms). Curated by Skill Harbor — a short pointer to @momentic-ai's official guide for authoring and running Momentic browser tests: the `*.test.yaml` / `*.module.yaml` formats, natural-language step targets and AI-powered assertions, environments and URL overrides, and the v1/v2 file-type conventions. Honest caveats: no license declared in the repository — license unknown, so this is a short fiche linking to the source, without reusing its content; guidance only — it teaches the format, it won't design a good test suite for you. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
+💳 Paid service — Momentic is a commercial AI end-to-end testing platform; this skill requires a Momentic account plus the Momentic CLI / MCP tools (check their pricing and terms). Curated by Skill Harbor — a short pointer to @momentic-ai's official guide for authoring and running Momentic browser, Android and iOS tests: the `*.test.yaml` / `*.module.yaml` formats, natural-language step targets, AI-powered assertions, environments, URL overrides, and v1/v2 file-type conventions, with separate web and mobile guides — the momentic-mobile CLI and local MCP server for Android/iOS, and the folded-in mobile skill. Hosted momentic_search_docs gives step options; without sign-in, use https://momentic.ai/docs/llms.txt. Honest caveats: the repository now declares the Momentic integration license, which permits installing and using the package to connect AI clients to Momentic; guidance only — it teaches the format, not test design. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
 
 - Listing: https://theskillharbor.com/products/momentic-ai-skills-momentic-test
 - Fiche en français: https://theskillharbor.com/fr/products/momentic-ai-skills-momentic-test

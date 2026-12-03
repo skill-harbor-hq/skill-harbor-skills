@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: jakubkrehel-skills-better-ui
-description: "UI polish reference with exact values — concentric radii, optical alignment, shadows, icon..."
+description: "UI polish reference with exact values — concentric radii, optical alignment, shadows, icons, hover..."
 ---
 
 # Better UI
 
-Honest caveats: typography belongs to better-typography and accessibility to better-accessibility (referenced, not included); values are exact, not ranges to approximate. Skill Harbor never reviews the code, review it yourself before use.
+Honest caveats: typography belongs to better-typography, accessibility to better-accessibility and motion to better-motion (referenced, not included); values are exact, not ranges to approximate. Skill Harbor never reviews the code, review it yourself before use.
 
 - Listing: https://theskillharbor.com/products/jakubkrehel-skills-better-ui
 - Fiche en français: https://theskillharbor.com/fr/products/jakubkrehel-skills-better-ui

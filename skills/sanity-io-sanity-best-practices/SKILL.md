@@ -1,7 +1,7 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: sanity-io-sanity-best-practices
-description: "Official Sanity best practices: schemas, GROQ, TypeGen, Visual Editing, framework integrations"
+description: "Official Sanity best practices: schemas, GROQ, TypeGen, Visual Editing, Studio edit links, API &..."
 ---
 
 # Sanity Best Practices

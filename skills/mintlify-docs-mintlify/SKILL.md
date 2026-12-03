@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: mintlify-docs-mintlify
-description: "Build Mintlify docs sites — pages, docs.json, components, navigation, API references"
+description: "Build and publish Mintlify docs sites — pages, docs.json, components, navigation, API references..."
 ---
 
 # Mintlify documentation reference
 
-Curated by Skill Harbor — @mintlify's own reference skill for building documentation sites on their platform: read `docs.json` first, then create MDX pages with proper frontmatter, configure navigation (groups, tabs, anchors, dropdowns, versions), use the quick-reference component set (callouts, steps, tabs, code groups, cards, accordions), set up API documentation (OpenAPI, AsyncAPI, playgrounds), follow the file-naming and internal-link conventions, and use the Mintlify CLI commands (`mint dev`, `mint broken-links`, `mint a11y`, `mint validate`) — with an index of deeper reference files to consult only when the task requires them. Honest caveats: specific to Mintlify's platform (not generic docs); references auxiliary files in the skill's `reference/` directory; MIT-licensed. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
+Curated by Skill Harbor — @mintlify's own reference skill for building documentation sites on their platform: read `docs.json` first, then create MDX pages with frontmatter, configure navigation (groups, tabs, anchors, dropdowns), use the component set (callouts, steps, tabs, code groups, cards, accordions), set up API documentation (OpenAPI, AsyncAPI, playgrounds), follow the file-naming and link conventions, and use the Mintlify CLI commands (`mint dev`, `mint broken-links`, `mint a11y`, `mint validate`, `mint deploy`) — with deeper reference files to consult only when needed. It also covers publishing (`mint deploy`, `mint login`, `mint claim`), the two Mintlify MCP servers (read-only search; writes with OAuth, branches, publish), migrations from Docusaurus, GitBook, ReadMe or Fern, and private knowledge bases. Honest caveats: Mintlify-only (not generic docs); auxiliary files in the skill's `reference/` directory; MIT-licensed; an unclaimed `mint deploy` site expires after 24 hours. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh. Updated December 3, 2026.
 
 - Listing: https://theskillharbor.com/products/mintlify-docs-mintlify
 - Fiche en français: https://theskillharbor.com/fr/products/mintlify-docs-mintlify

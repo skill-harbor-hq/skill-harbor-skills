@@ -6,7 +6,7 @@ description: "Export Expo web bundles, author Expo Router API routes, and deploy
 
 # EAS Hosting: deploy Expo web apps and API routes
 
-Honest caveats: EAS Hosting is a paid service with free-tier limits — production deploys use your plan's request and bandwidth allowance; requires an Expo account and the eas-cli; web hosting only — native builds and store releases belong to the eas-app-stores skill; route code examples use placeholder secrets, never paste real keys in chat. Discovered via skills.sh. Skill Harbor never reviews the code, review it yourself before use.
+Honest caveats: EAS Hosting is a paid service with free-tier limits — production deploys use your plan's request and bandwidth allowance; requires an Expo account and `npx --yes eas-cli@latest` (no global install); web hosting only — native builds and store releases belong to the eas-app-stores skill; route code examples use placeholder secrets, never paste real keys in chat. Discovered via skills.sh. Skill Harbor never reviews the code, review it yourself before use.
 
 - Listing: https://theskillharbor.com/products/expo-skills-eas-hosting
 - Fiche en français: https://theskillharbor.com/fr/products/expo-skills-eas-hosting

@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: frappe-skills-frappe-app-dev
-description: "Build full-stack Frappe Framework apps end-to-end — DocTypes, controllers, whitelisted APIs, bench..."
+description: "Run and change Frappe apps with Pilot — migrate, PR test sites, hostname aliases, semgrep scans..."
 ---
 
 # Frappe full-stack app builder
 
-Selected by Skill Harbor — short listing (the repo states no license, so no content is reproduced): @frappe's full-stack app-builder skill for the Frappe Framework. It teaches the agent to build or extend Frappe apps end-to-end — creating apps and bench sites, defining DocTypes and fields, writing controllers and lifecycle hooks, adding whitelisted REST APIs, working with `frappe.db` / `frappe.qb`, caching, realtime, background jobs, permissions and roles, testing, and Desk/portal UI — with strict operating rules (bare `bench`, always `--site`, `bench start` in background only, never duplicate a running instance) and progressive disclosure: load only the reference file needed for the current task from `references/`. Honest caveats: guidance only — the agent needs a real Frappe bench environment (Frappe/ERPNext install) to execute anything; license not stated by the source repo — short listing with a link only, nothing copied. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
+Selected by Skill Harbor — short listing (the repo states no license, so no content is reproduced): @frappe's Frappe app-development skill, now driven by Pilot. It teaches the agent to run and change Frappe apps through Pilot instead of bench — always --site, pilot start and pilot dev start in the foreground, pilot stop, memory trims that cut an idle bench from about 3.8 GB to about 450 MB — to spin up a test site for a PR (worktree plus gh pr checkout plus pilot dev setup, or a new multi-app bench), to serve a site on another hostname (site port versus Vite port, ignore_csrf back to 0), and to write code to Frappe's rules: whitelist methods with type hints, get_query with ignore_permissions=False in user-facing code, has_permission returning True or False, a semgrep scan of changed files with Frappe's rules, and IntegrationTestCase tests against the real database without mocks. Honest caveats: guidance only — the agent needs a real Frappe bench environment (Frappe/ERPNext install) to execute anything; license not stated by the source repo — short listing with a link only, nothing copied. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
 
 - Listing: https://theskillharbor.com/products/frappe-skills-frappe-app-dev
 - Fiche en français: https://theskillharbor.com/fr/products/frappe-skills-frappe-app-dev

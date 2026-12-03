@@ -1,7 +1,7 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: gadget-samsung-tizen-tvs
-description: "Control a compatible Samsung Tizen TV through its paired local WebSocket interface..."
+description: "Control a compatible Samsung Tizen TV through its paired, key-pinned local WebSocket interface..."
 ---
 
 # Samsung Tizen TVs

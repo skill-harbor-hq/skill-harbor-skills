@@ -1,7 +1,7 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: coreyhaines31-video
-description: "Create marketing videos with AI generation models, AI avatars, and programmatic frameworks — demos..."
+description: "Create marketing videos with current AI models (Veo 3.1, Runway Gen-4.5, Kling 4.0), AI avatars..."
 ---
 
 # Marketing Videos
