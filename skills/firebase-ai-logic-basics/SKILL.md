@@ -1,7 +1,7 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: firebase-ai-logic-basics
-description: "Official skill for integrating Firebase AI Logic (Gemini API) into web apps — setup, multimodal..."
+description: "Official skill for integrating Firebase AI Logic (Gemini API) into Android, iOS, Web, and Flutter..."
 ---
 
 # Firebase AI Logic Basics
