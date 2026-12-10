@@ -6,7 +6,7 @@ description: "31 native Muse agent skills, ported from community plugins"
 
 # Muse Skills Collection (31 skills)
 
-31 native skills for the Muse agent, ported from community plugins (Codex, Claude Code, Claude Cowork) — each skill ships a SKILL.md plus Python helpers and references.
+31 native skills for the Muse agent, ported from community plugins (Codex, Claude Code, Claude Cowork) — each skill ships a SKILL.md plus Python helpers and references. File fingerprints: 741 files at pinned commit 6e9d95c5 — signed manifest (hashes listed in the manifest). Note: the collection's own scoped installer (tools/muse_install.py) currently refuses this pinned version — its 30-skill policy names a folder that does not exist and omits two shipped skills (release-gate, matt-pocock-knowledge-work). Install by copying the skill folders you pick from skills/ at the pinned commit, and check file hashes against the fingerprint list above.
 
 - Listing: https://theskillharbor.com/products/muse-skills-collection
 - Fiche en français: https://theskillharbor.com/fr/products/muse-skills-collection

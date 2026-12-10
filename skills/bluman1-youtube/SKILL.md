@@ -6,7 +6,7 @@ description: "Search videos and manage your channel from Muse"
 
 # YouTube Connector for Muse
 
-A Muse agent skill that lets your agent search YouTube, read video details and manage your channel. No secrets in the repo — credentials stay in Muse's secure vault.
+Draft build: written from Google's public API docs, not yet live-tested end-to-end — the upload and comment paths have not been verified in a live flow. A Muse agent skill that lets your agent search YouTube, read video details and manage your channel. Auth is OAuth 2.0 only — no API key needed. No secrets in the repo — credentials stay in Muse's secure vault.
 
 - Listing: https://theskillharbor.com/products/bluman1-youtube
 - Fiche en français: https://theskillharbor.com/fr/products/bluman1-youtube

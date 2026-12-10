@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: smixs-visual-skills-image
-description: "Write model-specific image prompts — Nano Banana grounding and aspect tricks, GPT Image 2.5's..."
+description: "Write model-specific image prompts — Nano Banana 3 layers, SVG and 8K tricks, GPT Image 2.6's..."
 ---
 
-# Image prompting for Nano Banana and GPT Image 2.5
+# Image prompting for Nano Banana 3 and GPT Image 2.6
 
-Curated by Skill Harbor — @smixs's image-prompting skill for Nano Banana (NB2/NBP) and GPT Image 2.5 (Flare/Sunburst): it refuses to write prompts from the thin skill body alone and enforces a mandatory reading order — a model chooser, one model-specific reference (image grounding and extreme aspect ratios for Nano Banana; the 5-slot template and anti-slop banned words for GPT Image 2.5), universal golden rules, then task-shaped references (text rendering, editing, character continuity, de-slop photorealism, slides). A sibling `video` skill handles motion. Honest caveats: it writes prompts, it does not generate images — you still need API access to an image model, which is paid usage; CC-BY-4.0 requires attribution — credit Serge Shima when reusing it. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
+Curated by Skill Harbor — @smixs's image-prompting skill for Nano Banana 3 (NB3/NB2.1/NB2 Lite/NBP) and GPT Image 2.6 (Flare/Sunburst): it refuses to write prompts from the thin skill body alone and enforces a mandatory reading order — a model chooser, one model-specific reference (layers, 8K, SVG and dense perception for Nano Banana 3; the 5-slot template and anti-slop banned words for GPT Image 2.6), universal golden rules, then task-shaped references (text rendering, editing, character continuity, de-slop photorealism, slides, layered assets, animated GIFs). A sibling `video` skill handles motion. Honest caveats: it writes prompts, it does not generate images — you still need API access to an image model, which is paid usage; GPT Image 2.5 stays required for Responses/Batch API; CC-BY-4.0 requires attribution — credit Serge Shima when reusing it. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
 
 - Listing: https://theskillharbor.com/products/smixs-visual-skills-image
 - Fiche en français: https://theskillharbor.com/fr/products/smixs-visual-skills-image
