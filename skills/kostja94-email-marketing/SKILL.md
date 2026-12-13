@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: kostja94-email-marketing
-description: "Plan email marketing end to end: strategy, deliverability, KPIs."
+description: "Plan lifecycle email and newsletters with compliant deliverability."
 ---
 
 # Email Marketing Skill for Muse
 
-Plans email marketing end to end for a product or business: EDM vs newsletter (push vs nurture), five content types (onboarding sequences, campaigns, announcements, feature updates, blog/newsletter), deliverability setup (SPF, DKIM, DMARC, dedicated subdomain, Gmail/Yahoo bulk-sender compliance), and measurement (open/click rates, list hygiene, complaint rate under 0.3%). It starts with a quick assessment — goal (retention, conversion, reach), content mix, list size — then gives send cadence, subject-line and CTA best practices, and welcome-series structure. Discovered via skills.sh. Honest note: written with AI/SaaS products in mind, but the frameworks transfer to any newsletter; the optional "Contextus" context system mentioned in the skill is not required. Skill Harbor never reviews the code, review it yourself before use. Not verified.
+Audits, designs, and plans lifecycle email, newsletters, and deliverability (version 2.0.0): three-track domain and consent isolation (transactional, opt-in marketing on a dedicated subdomain, cold outbound only where lawful on isolated secondary domains with warm-up and per-mailbox caps), legal compliance boundaries (CAN-SPAM, GDPR/PECR, CASL), bulk-sender authentication (aligned SPF/DKIM/DMARC, RFC 8058 one-click unsubscribe, spam complaint rate under the 0.30% ceiling), list hygiene and sunset rules, and post-Apple MPP measurement based on CTR/CTOR and conversions rather than open rates, ending in a pre-send gate. Signup forms belong to Bricks, email attribution to Open Analytics, and subject lines and body copy to a copywriting skill. It never triggers live sends, never recommends purchasing or scraping lists, and never alters production DNS without authorization. Discovered via skills.sh. Advice and checklists only: no scripts, no network calls, nothing is sent. Skill Harbor never reviews the code, review it yourself before use. Not verified.
 
 - Listing: https://theskillharbor.com/products/kostja94-email-marketing
 - Fiche en français: https://theskillharbor.com/fr/products/kostja94-email-marketing

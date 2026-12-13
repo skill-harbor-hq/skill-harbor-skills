@@ -6,7 +6,7 @@ description: "Execute implementation plans with a fresh implementer subagent per
 
 # Subagent-Driven Development
 
-Honest caveats: it depends on a harness that can dispatch and message subagents (Claude Code style), on the companion scripts (`sdd-workspace`, `task-brief`, `review-package`) in the repo, and on sibling skills (using-git-worktrees, requesting-code-review, finishing-a-development-branch) for the full loop; it's demanding by design — "continuous execution" means the human is not consulted mid-plan. Skill Harbor never reviews the code, review it yourself before use.
+Honest caveats: it depends on a harness that can dispatch and message subagents (Claude Code style), on the companion scripts (`sdd-workspace`, `sdd-repo`, `task-brief`, `review-package`) and the 8 references/ files in the repo, and on sibling skills (using-git-worktrees, requesting-code-review, finishing-a-development-branch) for the full loop; it's demanding by design — "continuous execution" means the human is not consulted mid-plan. Re-pinned to v7.1.0 on 2026-12-12: before dispatching Task 1 it must read references/branch-guard.md, branch first if on main or master, and commit on main only on explicit human instruction. Skill Harbor never reviews the code, review it yourself before use.
 
 - Listing: https://theskillharbor.com/products/obra-subagent-driven-development
 - Fiche en français: https://theskillharbor.com/fr/products/obra-subagent-driven-development
