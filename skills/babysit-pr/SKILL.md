@@ -1,16 +1,14 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: babysit-pr
-description: "Monitor a pull request through review and CI, quietly."
+description: "Watch a pull request, fix real review and CI findings, and rebase when needed."
 ---
 
 # babysit-pr
 
-Many repos have AI review bots. They are helpful, even if they are not always right. Babysit PR starts from that fact: never write your own watcher, polling loop or sleep loop. Use one watcher per PR. In T3 Code, watch_pull_request wakes the agent when a check fails, the required checks pass, someone comments or reviews, or the branch conflicts. Everywhere else, pr-wait, from this skill's directory, prints one line per real event and exits 0 when the until condition is met or the PR merges, 1 when it needs the user, and 2 on bad input. Its ready mode means required checks green, Greptile or Macroscope reviewed the head, and no unresolved threads. Its green mode means required checks only, and any-change exits on the first event.
+Many repos have AI review bots. They are helpful, even if they are not always right. Babysit PR starts from that fact: never write your own watcher, polling loop or sleep loop. Use one watcher per PR. In T3 Code, watch_pull_request wakes the agent when checks or comments need attention. Everywhere else, scripts/pr-wait, run from this skill's directory, prints one line per real event and exits 0 when the until condition is met or the PR merges, 1 when it needs action, and 2 on bad input. Its ready mode means required checks green, Greptile or Macroscope reviewed the head, and no unresolved threads. Its green mode means required checks only, and any-change exits on the first event.
 
-Only the thread that owns the PR watches it. A delegated child task never calls watch_pull_request, since the parent owns the PR. A wake is news, not a merge decision: the merge gate must be checked separately. When handing off, unwatch first, since a watched thread stays in Working and out of the user's inbox. A merge or close ends the watch on its own. When an event needs no action, the turn ends without a message, and "still waiting" is never posted.
-
-Reviews follow strict rules: only act on checks and comments newer than the latest push, verify every bot finding against the source before changing code, fix real findings and CI failures, distinguish repository failures from infrastructure flakes, and reply with a written reason when dismissing...
+This skill does more than watch. It acts only on checks and comments newer than the latest push, verifies every bot finding against the code before changing anything, and separates real breaks from CI flakes. It fixes real review findings and CI failures and pushes those fixes to the PR branch, dismisses false positives or low-value asks with a written reason and resolves their threads, and rebases and pushes when the branch is BEHIND or DIRTY or new base commits touch the PR's files. CodeRabbit is advisory: fix real bugs it catches, but never wait for it or hold a merge on it. Macroscope rules, when present in .macroscope/check-run-agents, are read before replying to a Macroscope finding. Fixes stay small and proven, and if review fixes start growing the PR meaningfully, the skill stops and checks...
 
 - Listing: https://theskillharbor.com/products/babysit-pr
 - Fiche en français: https://theskillharbor.com/fr/products/babysit-pr
