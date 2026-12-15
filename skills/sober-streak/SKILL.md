@@ -12,7 +12,7 @@ Paid listing delivered by the seller. The seller's description is on the listing
 - Fiche en français: https://theskillharbor.com/fr/products/sober-streak
 - Category: Health
 - Price: Paid
-- Verification: unverified
+- Verification: verified
 - Source repo: n/a
 
 ## Install with Muse
