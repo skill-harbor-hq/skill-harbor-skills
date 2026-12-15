@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: telep-fax-send
-description: "Internet fax via Muse (in development)"
+description: "Paid listing on Skill Harbor, delivered by the seller."
 ---
 
 # FaxSend
 
-Internet fax through Muse — currently in development. The planned service sends faxes at $0.99 per page (planned pricing, subject to change). Not live yet: listed for visibility while Telep IO finishes building it. Created by Telep IO; updates at muse.telep.io.
+Paid listing delivered by the seller. The seller's description is on the listing page; it is not republished in this mirror.
 
 - Listing: https://theskillharbor.com/products/telep-fax-send
 - Fiche en français: https://theskillharbor.com/fr/products/telep-fax-send
@@ -18,10 +18,10 @@ Internet fax through Muse — currently in development. The planned service send
 ## Install with Muse
 
 1. Open the listing page above.
-2. Copy the install package from the page.
-3. Paste it into Muse and follow the steps there.
+2. This is a paid listing delivered by the seller: buy it from the seller through the listing page. There is no install package to copy from Skill Harbor before purchase.
+3. The seller delivers the files; follow the seller's installation instructions that come with them.
 
-Installs on Skill Harbor are copy-paste into Muse, never automatic.
+Installs on Skill Harbor are copy-paste into Muse, never automatic. Paid listings delivered by the seller are the exception: the seller delivers the files and their installation instructions.
 
 ## Discover more builds
 

@@ -21,7 +21,7 @@ Organize your digital life so that in case of death, incapacity, or emergency, y
 2. Copy the install package from the page.
 3. Paste it into Muse and follow the steps there.
 
-Installs on Skill Harbor are copy-paste into Muse, never automatic.
+Installs on Skill Harbor are copy-paste into Muse, never automatic. Paid listings delivered by the seller are the exception: the seller delivers the files and their installation instructions.
 
 ## Discover more builds
 

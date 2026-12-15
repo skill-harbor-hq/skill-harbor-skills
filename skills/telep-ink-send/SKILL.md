@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: telep-ink-send
-description: "Handwritten-style letters via Muse (planned)"
+description: "Paid listing on Skill Harbor, delivered by the seller."
 ---
 
 # InkSend
 
-Handwritten-style letters through Muse — planned, not built yet. The announced pricing is $3.99 per letter (planned, subject to change). Listed for visibility; there is no live service to use today. Created by Telep IO; updates at muse.telep.io.
+Paid listing delivered by the seller. The seller's description is on the listing page; it is not republished in this mirror.
 
 - Listing: https://theskillharbor.com/products/telep-ink-send
 - Fiche en français: https://theskillharbor.com/fr/products/telep-ink-send
@@ -18,10 +18,10 @@ Handwritten-style letters through Muse — planned, not built yet. The announced
 ## Install with Muse
 
 1. Open the listing page above.
-2. Copy the install package from the page.
-3. Paste it into Muse and follow the steps there.
+2. This is a paid listing delivered by the seller: buy it from the seller through the listing page. There is no install package to copy from Skill Harbor before purchase.
+3. The seller delivers the files; follow the seller's installation instructions that come with them.
 
-Installs on Skill Harbor are copy-paste into Muse, never automatic.
+Installs on Skill Harbor are copy-paste into Muse, never automatic. Paid listings delivered by the seller are the exception: the seller delivers the files and their installation instructions.
 
 ## Discover more builds
 

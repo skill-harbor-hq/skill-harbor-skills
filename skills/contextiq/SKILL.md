@@ -1,20 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: contextiq
-description: "Free visual toolkit for AI context engineering"
+description: "Paid listing on Skill Harbor, delivered by the seller."
 ---
 
 # ContextIQ
 
-Engineer your AI's context, visually. ContextIQ is a suite of 11 live tools for AI engineers, free on the public tools with no sign-up:
-
-- Token Inspector, compare token counts and costs across GPT-4o, Claude, Gemini and 20+ models before you commit.
-- AI Agent Protocol Inspector, scan any URL for MCP, A2A and ARD support, with live handshake and agent-card checks.
-- RAG Chunk Inspector, see exactly how documents split into chunks across strategies, with a live LLM context preview.
-- Agent Workflow Visualizer, paste a GitHub URL and see your agent graph (LangGraph, CrewAI, AutoGen, Google ADK, OpenAI Agents SDK).
-- Agent Trace Inspector, Memory Architecture Visualizer, HyDE Visualizer, OIDC Inspector, DNS Inspector, x402 Inspector, ERC-8004 Inspector, plus a Pro Agent Commerce Gate.
-
-Free to use; $5/month Pro unlocks PNG/SVG/PDF exports and shared links. Listed from the public site (contextiq.trango-compute.com), not tested by Skill Harbor. Review before relying on it, as always.
+Paid listing delivered by the seller. The seller's description is on the listing page; it is not republished in this mirror.
 
 - Listing: https://theskillharbor.com/products/contextiq
 - Fiche en français: https://theskillharbor.com/fr/products/contextiq
@@ -26,10 +18,10 @@ Free to use; $5/month Pro unlocks PNG/SVG/PDF exports and shared links. Listed f
 ## Install with Muse
 
 1. Open the listing page above.
-2. Copy the install package from the page.
-3. Paste it into Muse and follow the steps there.
+2. This is a paid listing delivered by the seller: buy it from the seller through the listing page. There is no install package to copy from Skill Harbor before purchase.
+3. The seller delivers the files; follow the seller's installation instructions that come with them.
 
-Installs on Skill Harbor are copy-paste into Muse, never automatic.
+Installs on Skill Harbor are copy-paste into Muse, never automatic. Paid listings delivered by the seller are the exception: the seller delivers the files and their installation instructions.
 
 ## Discover more builds
 

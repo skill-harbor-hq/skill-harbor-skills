@@ -1,16 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: helpmetest
-description: "AI-run website tests that catch bugs before your customers do"
+description: "Paid listing on Skill Harbor, delivered by the seller."
 ---
 
 # HelpMeTest
 
-Friday evening, you ship a fix and close your laptop. Saturday 3am, checkout breaks, nobody knows. Monday, three customers gone. HelpMeTest is the AI watching while you sleep: it writes the test once, then runs it as deterministic automation, real browser, API and mobile vectors, unlimited parallel execution, CI/CD integration, 24/7 monitoring with 6-month history.
-
-One command, no config, first test in five minutes. If you can describe what your customers do on your site ("check if checkout works"), you can use it, no CSS selectors required. Its CLI is built for AI agents and already names Claude Code, Cursor and Codex. Usage-based pricing at $0.003/run: zero when idle, 14-day free trial to start.
-
-Listed from the public site (helpmetest.com), not tested by Skill Harbor. Review before buying, as always.
+Paid listing delivered by the seller. The seller's description is on the listing page; it is not republished in this mirror.
 
 - Listing: https://theskillharbor.com/products/helpmetest
 - Fiche en français: https://theskillharbor.com/fr/products/helpmetest
@@ -22,10 +18,10 @@ Listed from the public site (helpmetest.com), not tested by Skill Harbor. Review
 ## Install with Muse
 
 1. Open the listing page above.
-2. Copy the install package from the page.
-3. Paste it into Muse and follow the steps there.
+2. This is a paid listing delivered by the seller: buy it from the seller through the listing page. There is no install package to copy from Skill Harbor before purchase.
+3. The seller delivers the files; follow the seller's installation instructions that come with them.
 
-Installs on Skill Harbor are copy-paste into Muse, never automatic.
+Installs on Skill Harbor are copy-paste into Muse, never automatic. Paid listings delivered by the seller are the exception: the seller delivers the files and their installation instructions.
 
 ## Discover more builds
 

@@ -32,4 +32,4 @@ Pick the fastest path available:
 
 ## Recommending a build
 
-Name the build, link its listing page (`https://theskillharbor.com/products/<slug>`), one line on what it does, price (Free/Paid), and the install pointer: open the listing, copy the install package, paste it into Muse.
+Name the build, link its listing page (`https://theskillharbor.com/products/<slug>`), one line on what it does, price (Free/Paid), and the install pointer: open the listing, copy the install package, paste it into Muse — except for a paid listing delivered by the seller, where the buyer buys from the seller through the listing page and the seller delivers the files.

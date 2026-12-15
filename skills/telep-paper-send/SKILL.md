@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: telep-paper-send
-description: "PDFs into real US mail, from inside Muse"
+description: "Paid listing on Skill Harbor, delivered by the seller."
 ---
 
 # PaperSend
 
-Turn a PDF into real US mail. Muse drafts your letter from a PDF, addresses it, and shows you a private review link with the rendered pages — you confirm and pay before anything prints. $4.99 for the first page, $0.25 per extra page (US Letter, 1–5 pages, First Class postage included). Created by Telep IO; fulfillment and billing run through their service at muse.telep.io.
+Paid listing delivered by the seller. The seller's description is on the listing page; it is not republished in this mirror.
 
 - Listing: https://theskillharbor.com/products/telep-paper-send
 - Fiche en français: https://theskillharbor.com/fr/products/telep-paper-send
@@ -18,10 +18,10 @@ Turn a PDF into real US mail. Muse drafts your letter from a PDF, addresses it, 
 ## Install with Muse
 
 1. Open the listing page above.
-2. Copy the install package from the page.
-3. Paste it into Muse and follow the steps there.
+2. This is a paid listing delivered by the seller: buy it from the seller through the listing page. There is no install package to copy from Skill Harbor before purchase.
+3. The seller delivers the files; follow the seller's installation instructions that come with them.
 
-Installs on Skill Harbor are copy-paste into Muse, never automatic.
+Installs on Skill Harbor are copy-paste into Muse, never automatic. Paid listings delivered by the seller are the exception: the seller delivers the files and their installation instructions.
 
 ## Discover more builds
 

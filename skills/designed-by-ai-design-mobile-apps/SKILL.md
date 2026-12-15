@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: designed-by-ai-design-mobile-apps
-description: "Design mobile apps with AI assistance — free trial, then ~$49.99/mo."
+description: "Paid listing on Skill Harbor, delivered by the seller."
 ---
 
 # Sleek Mobile App Design Skill for Muse
 
-💳 Paid API required. Curated by Skill Harbor — a free, open-source skill (MIT) by @designed-by-ai, listed here with credit to its creator. Connects Muse to the Sleek AI mobile-app design tool via its REST API: create projects, describe what you want in plain language, and get back rendered screens — with live streaming in the Sleek editor, screenshot capture (viewport and full-height), and implementation guidance for HTML prototypes, React Native, and SwiftUI (icon sets, fonts, navigation). The skill documents the full API contract (projects, components, chat runs, screenshots, references) and sensible workflows: style directions authored per variation, pinned versions, polling, and idempotency. Discovered via skills.sh. Honest note: the Sleek service is paid — new accounts get roughly one design run of trial credits; sustained use needs the Pro plan (stated in the skill as $49.99/month or $360/year for ~650 screens). Requires a SLEEK_API_KEY stored in your secure vault, never pasted raw. Skill Harbor never reviews the code, review it yourself before use. Not verified.
+Paid listing delivered by the seller. The seller's description is on the listing page; it is not republished in this mirror.
 
 - Listing: https://theskillharbor.com/products/designed-by-ai-design-mobile-apps
 - Fiche en français: https://theskillharbor.com/fr/products/designed-by-ai-design-mobile-apps
@@ -18,10 +18,10 @@ description: "Design mobile apps with AI assistance — free trial, then ~$49.99
 ## Install with Muse
 
 1. Open the listing page above.
-2. Copy the install package from the page.
-3. Paste it into Muse and follow the steps there.
+2. This is a paid listing delivered by the seller: buy it from the seller through the listing page. There is no install package to copy from Skill Harbor before purchase.
+3. The seller delivers the files; follow the seller's installation instructions that come with them.
 
-Installs on Skill Harbor are copy-paste into Muse, never automatic.
+Installs on Skill Harbor are copy-paste into Muse, never automatic. Paid listings delivered by the seller are the exception: the seller delivers the files and their installation instructions.
 
 ## Discover more builds
 

@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: maritime
-description: "A persistent Linux desktop for your AI agent, driven through MCP"
+description: "Paid listing on Skill Harbor, delivered by the seller."
 ---
 
 # Maritime
 
-Maritime gives your agent a persistent computer: a Linux desktop (XFCE, Chromium, LibreOffice) per end user, driven through the Maritime MCP server. Your model calls get_computer once, then works in a screenshot, act, verify loop. Desktops stay warm, sleep when idle, and keep files, browser logins, and state between sessions. For a Muse-style build, you bring the context and connectors; Maritime handles the computer it works on. Paid plans from $20/month.
+Paid listing delivered by the seller. The seller's description is on the listing page; it is not republished in this mirror.
 
 - Listing: https://theskillharbor.com/products/maritime
 - Fiche en français: https://theskillharbor.com/fr/products/maritime
@@ -18,10 +18,10 @@ Maritime gives your agent a persistent computer: a Linux desktop (XFCE, Chromium
 ## Install with Muse
 
 1. Open the listing page above.
-2. Copy the install package from the page.
-3. Paste it into Muse and follow the steps there.
+2. This is a paid listing delivered by the seller: buy it from the seller through the listing page. There is no install package to copy from Skill Harbor before purchase.
+3. The seller delivers the files; follow the seller's installation instructions that come with them.
 
-Installs on Skill Harbor are copy-paste into Muse, never automatic.
+Installs on Skill Harbor are copy-paste into Muse, never automatic. Paid listings delivered by the seller are the exception: the seller delivers the files and their installation instructions.
 
 ## Discover more builds
 

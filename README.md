@@ -16,11 +16,11 @@ Regenerated from the live catalog on a regular basis. The listing pages on https
 
 ## Install model
 
-Skill Harbor installs are copy-paste: open the listing page, copy the install package, paste it into Muse. There is no `npx`/CLI install path.
+Skill Harbor installs are copy-paste: open the listing page, copy the install package, paste it into Muse. There is no `npx`/CLI install path. Paid listings delivered by the seller are the exception: buy from the seller through the listing page, and the seller delivers the files — there is no install package to copy from Skill Harbor before purchase.
 
 ## License
 
-The Skill Harbor-curated content in this mirror (listing summaries, descriptions, curation notes, install pointers, and the Skill Harbor name) is © 2026 Skill Harbor, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see `LICENSE`. You may share and adapt it, even commercially, with credit to Skill Harbor and a note of changes.
+The Skill Harbor-curated content in this mirror (listing summaries, descriptions, curation notes, install pointers, and the Skill Harbor name) is © 2026 Skill Harbor, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see `LICENSE`. You may share and adapt it, even commercially, with credit to Skill Harbor and a note of changes. Paid listings delivered by their seller appear here with basic metadata only (name, category, price, verification status, source repository URL when there is one, and the listing link): their seller description and tagline are not republished in this mirror and are not covered by this CC BY licence.
 
 Each listed skill is the work of its own creator and remains under its own license — check the listing page and the skill's source repository for terms.
 

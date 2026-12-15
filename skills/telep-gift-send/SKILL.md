@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: telep-gift-send
-description: "Digital gift cards and rewards via Muse"
+description: "Paid listing on Skill Harbor, delivered by the seller."
 ---
 
 # GiftSend
 
-Send digital gift cards and prepaid rewards through Muse. Pick the recipient, amount, brand, and a short message — Muse drafts the reward, you review it, then pay face value plus a $2.99 service fee. Delivered by email, text, or link via Tremendous. Gift cards, Visa/Mastercard prepaid, and charity only. Created by Telep IO; fulfillment and billing at muse.telep.io.
+Paid listing delivered by the seller. The seller's description is on the listing page; it is not republished in this mirror.
 
 - Listing: https://theskillharbor.com/products/telep-gift-send
 - Fiche en français: https://theskillharbor.com/fr/products/telep-gift-send
@@ -18,10 +18,10 @@ Send digital gift cards and prepaid rewards through Muse. Pick the recipient, am
 ## Install with Muse
 
 1. Open the listing page above.
-2. Copy the install package from the page.
-3. Paste it into Muse and follow the steps there.
+2. This is a paid listing delivered by the seller: buy it from the seller through the listing page. There is no install package to copy from Skill Harbor before purchase.
+3. The seller delivers the files; follow the seller's installation instructions that come with them.
 
-Installs on Skill Harbor are copy-paste into Muse, never automatic.
+Installs on Skill Harbor are copy-paste into Muse, never automatic. Paid listings delivered by the seller are the exception: the seller delivers the files and their installation instructions.
 
 ## Discover more builds
 

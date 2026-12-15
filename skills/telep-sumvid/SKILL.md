@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: telep-sumvid
-description: "Video summaries for Muse"
+description: "Paid listing on Skill Harbor, delivered by the seller."
 ---
 
 # Sumvid
 
-Video summaries for Muse. Ask about a YouTube video and Sumvid returns a concise summary with the key points — no need to watch the whole thing in-session. Pricing is set by the provider; see current rates on their site. Created by Telep IO; the service runs at muse.telep.io.
+Paid listing delivered by the seller. The seller's description is on the listing page; it is not republished in this mirror.
 
 - Listing: https://theskillharbor.com/products/telep-sumvid
 - Fiche en français: https://theskillharbor.com/fr/products/telep-sumvid
@@ -18,10 +18,10 @@ Video summaries for Muse. Ask about a YouTube video and Sumvid returns a concise
 ## Install with Muse
 
 1. Open the listing page above.
-2. Copy the install package from the page.
-3. Paste it into Muse and follow the steps there.
+2. This is a paid listing delivered by the seller: buy it from the seller through the listing page. There is no install package to copy from Skill Harbor before purchase.
+3. The seller delivers the files; follow the seller's installation instructions that come with them.
 
-Installs on Skill Harbor are copy-paste into Muse, never automatic.
+Installs on Skill Harbor are copy-paste into Muse, never automatic. Paid listings delivered by the seller are the exception: the seller delivers the files and their installation instructions.
 
 ## Discover more builds
 
