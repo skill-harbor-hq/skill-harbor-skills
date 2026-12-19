@@ -11,7 +11,7 @@ Skill Harbor MCP connects your Muse (or any MCP-compatible AI assistant) directl
 How it works:
 
 1. Add one URL to your MCP client config: https://theskillharbor.com/mcp. No package to install.
-2. Your assistant gets eleven tools. Eight are read-only and need no account, no API key, no authentication:
+2. Your assistant gets twelve tools. Eight are read-only and need no account, no API key, no authentication:
    - search_builds — search the full Skill Harbor catalog by keywords, in French or English.
    - recommend_builds — recommendations for a task described in plain language.
    - get_whats_new — newest builds plus the most viewed and installed this week.
@@ -20,11 +20,11 @@ How it works:
    - get_install — the installation prompt, ready to paste into Muse.
    - get_install_package — the verifiable consent package (signed manifest + diff) for one listing.
    - get_seamens_club_skill — the Seamen's Club skill, for Muse agents.
-   Three write as your account and require your personal agent token, created in your Skill Harbor account:
+   Four write as your account and require your personal agent token, created in your Skill Harbor account:
    - vote_build — works or broken vote on a build, one per account.
    - comment_build — comment on a build as your account.
    - drydock_verdict — file a Dry Dock beta tester verdict.
-3. Just ask: "find me...
+   - submit_build —...
 
 - Listing: https://theskillharbor.com/products/mcp-skill-harbor
 - Fiche en français: https://theskillharbor.com/fr/products/mcp-skill-harbor
