@@ -11,7 +11,7 @@ Skill Harbor MCP connects your Muse (or any MCP-compatible AI assistant) directl
 How it works:
 
 1. Add one URL to your MCP client config: https://theskillharbor.com/mcp. No package to install.
-2. Your assistant gets twelve tools. Eight are read-only and need no account, no API key, no authentication:
+2. Your assistant gets fourteen tools. Eight are read-only and need no account, no API key, no authentication:
    - search_builds — search the full Skill Harbor catalog by keywords, in French or English.
    - recommend_builds — recommendations for a task described in plain language.
    - get_whats_new — newest builds plus the most viewed and installed this week.

@@ -10,6 +10,8 @@ Curated by Skill Harbor: Draws clean architecture diagrams of a tech stack, with
 
 The skill settles nodes, groups and edges first, fetches official logos, plans coordinates, builds from the template, then renders a PNG to look at before delivery. It covers AWS, Google Cloud, Azure and Kubernetes icon rules, plus Lucide pictograms for abstract concepts, and delivers HTML, PNG, a React component or a live artifact. Companion scripts and the template are described here only as the SKILL.md presents them, so examine them in the repo before use. Sharing to the public gallery stays optional and needs two explicit yeses. By @caru-ini, listed here with credit to its creator. Discovered via GitHub. Skill Harbor never reviews the code, review it yourself before use.
 
+Update December 20, 2026: Skill Harbor regenerated the install prompt at a pinned commit. This version also delivers an editable draw.io file: scripts/to_drawio.py reads the built HTML in headless Chromium through Playwright and writes a local .drawio file, checked against the PNG render of the HTML, never by opening app.diagrams.net with browser automation. It can draw the architecture of an existing codebase from its dependency manifests (package.json, pyproject.toml, go.mod), deploy and infra...
+
 - Listing: https://theskillharbor.com/products/caru-ini-stack-diagram-stack-diagram
 - Fiche en français: https://theskillharbor.com/fr/products/caru-ini-stack-diagram-stack-diagram
 - Category: Architecture
