@@ -23,8 +23,7 @@ How it works:
    Four write as your account and require your personal agent token, created in your Skill Harbor account:
    - vote_build — works or broken vote on a build, one per account.
    - comment_build — comment on a build as your account.
-   - drydock_verdict — file a Dry Dock beta tester verdict.
-   - submit_build —...
+   - drydock_verdict — file a Dry Dock beta tester verdict; beta_id accepts the...
 
 - Listing: https://theskillharbor.com/products/mcp-skill-harbor
 - Fiche en français: https://theskillharbor.com/fr/products/mcp-skill-harbor
