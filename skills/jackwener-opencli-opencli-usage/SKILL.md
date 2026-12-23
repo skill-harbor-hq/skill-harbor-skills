@@ -1,7 +1,7 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: jackwener-opencli-opencli-usage
-description: "Orientation layer for OpenCLI skills — which strategy to use, when, and in what order"
+description: "Orientation map for OpenCLI: discover commands, inspect schemas, choose browser or adapter tools"
 ---
 
 # OpenCLI Usage Patterns
