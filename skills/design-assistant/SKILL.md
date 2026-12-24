@@ -13,7 +13,7 @@ Design help for non-designers: concrete critiques and 2-3 concepts for covers, p
 - Category: Beta
 - Price: Free
 - Verification: unverified
-- Source repo: https://github.com/skill-harbor-hq/house-skills/blob/main/design-assistant/SKILL.md
+- Source repo: https://github.com/skill-harbor-hq/house-skills/blob/304de5e87b5da95e3e4cc0711b35fa8be085e017/design-assistant/SKILL.md
 
 ## Install with Muse
 

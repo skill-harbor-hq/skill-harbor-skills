@@ -1,12 +1,12 @@
 <!-- AUTO-GENERATED from the Skill Harbor catalog. Do not edit by hand. -->
 ---
 name: haiderfarooq3-khan-explainer-khan-explainer
-description: "Make Khan Academy style explainer videos locally on macOS: a pen draws on a blackboard or..."
+description: "Make Khan Academy style explainer videos locally on macOS or Windows: a pen draws on a blackboard..."
 ---
 
 # Khan Explainer
 
-Make Khan Academy style explainer videos locally on macOS: a pen draws on a blackboard or whiteboard while a voice explains, from one scene file to one MP4 — blackboard lessons, arrows and captions drawn over product screenshots, and vertical clips cut from a YouTube video or podcast with the speaker's real audio, using HTML canvas, Playwright, the built-in `say` voice and ffmpeg, with optional ElevenLabs or free local Kokoro voices.
+Make Khan Academy style explainer videos locally on macOS or Windows: a pen draws on a blackboard or whiteboard while a voice explains, from one scene file to one MP4 — blackboard lessons, arrows and captions drawn over product screenshots, and vertical clips cut from a YouTube video or podcast with the speaker's real audio, using HTML canvas, Playwright and ffmpeg. The default English voice is Phonon, a free local narrator, after a separate one-time setup download of about 100 MB (Python 3.9 or newer); without it the computer's own voice speaks, with optional ElevenLabs or free local Kokoro voices.
 
 - Listing: https://theskillharbor.com/products/haiderfarooq3-khan-explainer-khan-explainer
 - Fiche en français: https://theskillharbor.com/fr/products/haiderfarooq3-khan-explainer-khan-explainer
