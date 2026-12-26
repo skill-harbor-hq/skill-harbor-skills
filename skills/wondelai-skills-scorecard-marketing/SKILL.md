@@ -6,7 +6,7 @@ description: "Build quiz and assessment funnels — concept hooks, scored questi
 
 # Scorecard marketing: quiz funnels that convert
 
-Honest caveats: a marketing methodology, not a platform — you still need your own landing-page tooling, email provider and traffic; its further-reading section links to a book on Amazon; MIT-licensed. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
+Honest caveats: a marketing methodology, not a platform — you still need your own landing-page tooling, email provider and traffic; its further-reading section links to a book on Amazon, without an affiliate tag; MIT-licensed. Skill Harbor never reviews the code, review it yourself before use. Discovered via skills.sh.
 
 - Listing: https://theskillharbor.com/products/wondelai-skills-scorecard-marketing
 - Fiche en français: https://theskillharbor.com/fr/products/wondelai-skills-scorecard-marketing
